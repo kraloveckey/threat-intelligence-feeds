@@ -694,8 +694,13 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
 1. **Add a row** to `threat-intelligence-feeds.csv`:
 
    ```csv
-   Vendor;Description;Category;Url
+   Vendor;Description;Category;Url;FeedStatus
    ```
+
+   Use UTF-8 and exactly these five columns. Leave `FeedStatus` empty for a new feed
+   (keep the final `;`); the daily job fills it in. Allowed statuses are empty,
+   `Active`, `Offline`, `Restricted` and `N/A`. Quote fields containing semicolons.
+   Tabs and unresolved merge conflict markers are rejected.
 
 2. **Choose the right category** — see the table above for descriptions. Key rules:
    - Feed must have a **direct, machine-readable URL** (raw text, CSV, JSON) — if not, use `REPO`.
@@ -721,5 +726,25 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
    ```
 
 5. **Open a Pull Request** with a short description of the feed and why it belongs here.
+
+The **Validate feeds** workflow runs on opened, reopened and updated pull requests,
+pushes to `main`, and manual runs. Its **CSV validation** check runs the validator
+tests and validates the database: exact header and column count, required values,
+categories, HTTP(S) URL prefixes, statuses, duplicate category+URL pairs, tabs and
+merge conflict markers. Errors include line numbers in the Actions log. This check
+does not modify files or contact feed URLs; the daily workflow checks availability.
+Fork pull requests may require maintainer approval before Actions can run.
+
+Run the same checks locally from the repository root:
+
+```bash
+python3 -m unittest discover -s tests -v
+python3 scripts/tif-validator.py
+```
+
+To enforce the check before merging, configure `CSV validation` as a required
+status check for `main` in the repository's branch protection or ruleset settings.
+Adding the workflow alone does not make failed checks block merges. Account for
+the daily workflow's direct push to `main` before enforcing branch restrictions.
 
 Valid categories: `IP` `DNS` `URL` `MD5` `SHA1` `SHA256` `HASH` `SSL` `JA3` `CVEID` `RANSOMWARELEAK` `MISP` `IOC` `BLOCKLIST` `REPO` `RESTRICTED` `GEOIP` `RSS` `FRAMEWORK` `OSINT` `SANDBOX`.
