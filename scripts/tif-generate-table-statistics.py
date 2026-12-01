@@ -11,7 +11,7 @@ CSV_FILE   = os.path.join(os.path.dirname(__file__), '..', 'threat-intelligence-
 OUTPUT_FILE = os.path.join(os.path.dirname(__file__), '..', 'README-STATISTICS.md')
 
 CATEGORY_ORDER = [
-    'IP', 'DNS', 'URL', 'MD5', 'SHA1', 'SHA256',
+    'IP', 'DNS', 'URL', 'MD5', 'SHA1', 'SHA256', 'HASH',
     'SSL', 'JA3', 'CVEID', 'RANSOMWARELEAK', 'MISP',
     'IOC', 'BLOCKLIST', 'REPO', 'RESTRICTED', 'GEOIP',
     'RSS', 'FRAMEWORK', 'OSINT', 'SANDBOX',

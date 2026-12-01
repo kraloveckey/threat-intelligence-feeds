@@ -9,7 +9,7 @@ import os
 import sys
 
 VALID_CATEGORIES = [
-    'SSL', 'IP', 'DNS', 'URL', 'MD5', 'SHA1', 'SHA256',
+    'SSL', 'IP', 'DNS', 'URL', 'MD5', 'SHA1', 'SHA256', 'HASH',
     'CVEID', 'RANSOMWARELEAK', 'JA3', 'MISP',
     'IOC', 'BLOCKLIST', 'REPO', 'RESTRICTED', 'GEOIP',
     'RSS', 'FRAMEWORK', 'OSINT', 'SANDBOX',

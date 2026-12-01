@@ -20,7 +20,7 @@ README_FILE = os.path.join(REPO_ROOT, 'README.md')
 STATS_FILE  = os.path.join(REPO_ROOT, 'README-STATISTICS.md')
 
 CATEGORY_ORDER = [
-    'IP', 'DNS', 'URL', 'MD5', 'SHA1', 'SHA256',
+    'IP', 'DNS', 'URL', 'MD5', 'SHA1', 'SHA256', 'HASH',
     'SSL', 'JA3', 'CVEID', 'RANSOMWARELEAK', 'MISP',
     'IOC', 'BLOCKLIST', 'REPO', 'RESTRICTED', 'GEOIP',
     'RSS', 'FRAMEWORK', 'OSINT', 'SANDBOX',
@@ -33,6 +33,7 @@ CATEGORY_DESCRIPTIONS = {
     'MD5':           'MD5 hashes of malicious files',
     'SHA1':          'SHA1 hashes of malicious files',
     'SHA256':        'SHA256 hashes of malicious files',
+    'HASH':          'File hashes with mixed or unspecified algorithms',
     'SSL':           'Malicious SSL certificate fingerprints',
     'JA3':           'JA3 TLS client fingerprints',
     'CVEID':         'Known exploited CVE identifiers',

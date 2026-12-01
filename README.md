@@ -27,18 +27,19 @@ Sources aggregated from:
 <!-- STATS_TABLE_START -->
 | Category | Description | Count |
 | --- | --- | --- |
-| `IP` | Malicious / suspicious IPv4 addresses and CIDR ranges | 170 |
-| `DNS` | Malicious or suspicious domain names | 26 |
+| `IP` | Malicious / suspicious IPv4 addresses and CIDR ranges | 171 |
+| `DNS` | Malicious or suspicious domain names | 28 |
 | `URL` | Malicious / phishing / C2 URLs | 35 |
 | `MD5` | MD5 hashes of malicious files | 6 |
 | `SHA1` | SHA1 hashes of malicious files | 3 |
 | `SHA256` | SHA256 hashes of malicious files | 5 |
+| `HASH` | File hashes with mixed or unspecified algorithms | 4 |
 | `SSL` | Malicious SSL certificate fingerprints | 1 |
 | `JA3` | JA3 TLS client fingerprints | 1 |
 | `CVEID` | Known exploited CVE identifiers | 4 |
 | `RANSOMWARELEAK` | Ransomware leak site victim data aggregated from multiple gang leak sites | 1 |
 | `MISP` | Structured MISP-format feeds (importable directly into MISP platform) | 6 |
-| `IOC` | Mixed-type IOC feeds containing multiple indicator types (IP, domain, URL, hash, etc.) | 34 |
+| `IOC` | Mixed-type IOC feeds containing multiple indicator types (IP, domain, URL, hash, etc.) | 32 |
 | `BLOCKLIST` | General-purpose IP blocklists — ISPs, ASNs, gaming, ad-trackers (not strictly threat intel) | 43 |
 | `REPO` | GitHub repositories with IOC collections — no direct machine-readable feed URL | 63 |
 | `RESTRICTED` | Feeds requiring registration or an API key (free or commercial) to access | 6 |
@@ -47,7 +48,7 @@ Sources aggregated from:
 | `FRAMEWORK` | Threat intelligence frameworks, matrices, and tracking tools (MITRE, APT maps, etc.) | 4 |
 | `OSINT` | Open-source intelligence platforms and search engines for IOC investigation | 6 |
 | `SANDBOX` | Online malware analysis sandboxes for dynamic file and URL analysis | 3 |
-| **Total** | | **431** |
+| **Total** | | **436** |
 <!-- STATS_TABLE_END -->
 
 ---
@@ -144,7 +145,7 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
 
 <!-- FEEDS_TABLE_START -->
 
-### IP (170)
+### IP (171)
 
 | Vendor | Description | Status | URL |
 | --- | --- | :---: | --- |
@@ -310,6 +311,7 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
 | StopForumSpam | Banned IPs – all time (ZIP) | <abbr title="Active">🟢</abbr> | [↗](http://www.stopforumspam.com/downloads/bannedips.zip) |
 | StopForumSpam | Forum spammer IPs – last 365 days (ZIP) | <abbr title="Active">🟢</abbr> | [↗](http://www.stopforumspam.com/downloads/listed_ip_365.zip) |
 | StopForumSpam | Forum spammer IPs – last 180 days ALL (ZIP) | <abbr title="Active">🟢</abbr> | [↗](https://www.stopforumspam.com/downloads/listed_ip_180_all.zip) |
+| ThreatCluster | Suricata rules for current network indicators | <abbr title="Not checked">⚪</abbr> | [↗](https://threatcluster.io/api/iocs/public/suricata.rules) |
 | threatview.io | OSINT IOCs from Twitter and Pastebin | <abbr title="Active">🟢</abbr> | [↗](https://threatview.io/Downloads/Experimental-IOC-Tweets.txt) |
 | threatview.io | High Confidence Cobalt Strike C2 Feed | <abbr title="Active">🟢</abbr> | [↗](https://threatview.io/Downloads/High-Confidence-CobaltStrike-C2%20-Feeds.txt) |
 | threatview.io | IP High Confidence Feed | <abbr title="Active">🟢</abbr> | [↗](https://threatview.io/Downloads/IP-High-Confidence-Feed.txt) |
@@ -319,7 +321,7 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
 | X4BNet | VPN IPs | <abbr title="Active">🟢</abbr> | [↗](https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt) |
 | Yoyo | Yoyo Ad Server IPs | <abbr title="Active">🟢</abbr> | [↗](http://pgl.yoyo.org/adservers/iplist.php?ipformat=plain&showintro=0&mimetype=plaintext) |
 
-### DNS (26)
+### DNS (28)
 
 | Vendor | Description | Status | URL |
 | --- | --- | :---: | --- |
@@ -347,6 +349,8 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
 | spydisec | Spam/Scam/Abuse Domains Blocklist | <abbr title="Active">🟢</abbr> | [↗](https://spydisec.com/spamblocklist.txt) |
 | spydisec | Ads and Tracking Domains Blocklist | <abbr title="Active">🟢</abbr> | [↗](https://spydisec.com/adsblocklist.txt) |
 | spydisec | Permanent append-only Malicious Domains archive | <abbr title="Offline">🔴</abbr> | [↗](https://spydisec.com/permanentMaliciousDomainList.txt) |
+| ThreatCluster | High-confidence malicious domains from incident reporting, last 30 days (TXT) | <abbr title="Not checked">⚪</abbr> | [↗](https://threatcluster.io/api/iocs/public/domains.txt) |
+| ThreatCluster | Malicious domains as hosts file for Pi-hole and AdGuard Home (TXT) | <abbr title="Not checked">⚪</abbr> | [↗](https://threatcluster.io/api/iocs/public/hosts.txt) |
 | threatview.io | Domain High Confidence Feed | <abbr title="Active">🟢</abbr> | [↗](https://threatview.io/Downloads/DOMAIN-High-Confidence-Feed.txt) |
 | tsirolnik | Spam Domains List | <abbr title="Active">🟢</abbr> | [↗](https://raw.githubusercontent.com/tsirolnik/spam-domains-list/master/spamdomains.txt) |
 
@@ -419,6 +423,15 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
 | ExtSentry | Browser extension CRX SHA-256 file hashes | <abbr title="Active">🟢</abbr> | [↗](https://raw.githubusercontent.com/ExtSentry/ExtSentry.github.io/main/feeds/ioc_crx_sha256_hashes.txt) |
 | OffSeq Mirage | SHA256 hashes of payloads captured by the Mirage honeypot sensors in the last 30 days - plain text, one hash per line, rebuilt daily, CC BY 4.0 | <abbr title="Active">🟢</abbr> | [↗](https://feeds.offseq.com/mirage-feed/latest/hashes-sha256-30d.txt) |
 
+### HASH (4)
+
+| Vendor | Description | Status | URL |
+| --- | --- | :---: | --- |
+| mthcht | LOLDriver List | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/Drivers/loldrivers_only_hashes_list.csv) |
+| mthcht | Malicious Bootloader List | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/Drivers/malicious_bootloaders_only_hashes_list.csv) |
+| SentinelPhishFeed | File hash IOCs (MD5/SHA) | <abbr title="Active">🟢</abbr> | [↗](https://raw.githubusercontent.com/rjn32s/SentinelPhishFeed/main/hashes.txt) |
+| ThreatCluster | Malware file hashes from validated incident reporting (TXT) | <abbr title="Not checked">⚪</abbr> | [↗](https://threatcluster.io/api/iocs/public/hashes.txt) |
+
 ### SSL (1)
 
 | Vendor | Description | Status | URL |
@@ -457,7 +470,7 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
 | MISP Feed CERT-FR | MISP Feed CERT-FR Hashes | <abbr title="Active">🟢</abbr> | [↗](https://misp.cert.ssi.gouv.fr/feed-misp/hashes.csv) |
 | OffSeq Mirage | Native MISP feed of Mirage honeypot attackers, payload URLs and hashes, rebuilt daily, CC BY 4.0 | <abbr title="Active">🟢</abbr> | [↗](https://feeds.offseq.com/mirage-feed/misp/manifest.json) |
 
-### IOC (34)
+### IOC (32)
 
 | Vendor | Description | Status | URL |
 | --- | --- | :---: | --- |
@@ -480,15 +493,13 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
 | mthcht | Dynamic DNS domains list | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/DYNDNS/dyndns_list.csv) |
 | mthcht | Sinkholed Domains | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/Domains/sinkholed_servers/sinkholed_domains.csv) |
 | mthcht | Hijacklibs | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/Hijacklibs/hijacklibs_list.csv) |
-| mthcht | LOLDriver List | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/Drivers/loldrivers_only_hashes_list.csv) |
-| mthcht | Malicious Bootloader List | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/Drivers/malicious_bootloaders_only_hashes_list.csv) |
 | mthcht | Malicious SSL Certificates List | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/SSL%20CERTS/ssl_certificates_malicious_list.csv) |
 | mthcht | Ransomware known file extensions | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/ransomware_extensions_list.csv) |
 | mthcht | Ransomware known file name ransom notes | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/ransomware_notes_list.csv) |
 | mthcht | Windows ASR rules | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/windows_asr_rules.csv) |
 | mthcht | GeoIP services Lists | <abbr title="Offline">🔴</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/GeoIP/ip_location_sites_list.csv) |
 | rosti.bin | Public threat intelligence reports feed | <abbr title="Active">🟢</abbr> | [↗](https://rosti.bin.re/feeds) |
-| SentinelPhishFeed | File hash IOCs (MD5/SHA) | <abbr title="Active">🟢</abbr> | [↗](https://raw.githubusercontent.com/rjn32s/SentinelPhishFeed/main/hashes.txt) |
+| ThreatCluster | Network indicators - domains, IPs and URLs with first/last seen (CSV) | <abbr title="Not checked">⚪</abbr> | [↗](https://threatcluster.io/api/iocs/public/feed.csv) |
 | threatview.io | Bitcoin Address Intel | <abbr title="Active">🟢</abbr> | [↗](https://threatview.io/Downloads/MALICIOUS-BITCOIN_FEED.txt) |
 | tweetfeed.live | IOCs shared by infosec community on Twitter – Today (IP/URL/DNS/Hash) | <abbr title="Active">🟢</abbr> | [↗](https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv) |
 | tweetfeed.live | IOCs shared by infosec community on Twitter – Week (IP/URL/DNS/Hash) | <abbr title="Active">🟢</abbr> | [↗](https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv) |
@@ -691,6 +702,7 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
    - If the feed requires **registration or an API key**, use `RESTRICTED` and note it in the Description. Status will be shown as 🔒 and the URL will not be checked automatically.
    - If it's a **GitHub repository** without a direct machine-readable URL, use `REPO`. Status will be checked automatically (🟢 if reachable, 🔴 if deleted/unavailable).
    - If the feed contains **mixed IOC types** (IP + domain + hash in one file), use `IOC`.
+   - If the feed contains **only file hashes**, use `MD5`, `SHA1` or `SHA256` when the algorithm is known and uniform; use `HASH` for mixed or unspecified algorithms.
    - If it's a general **ISP / ASN / ad-tracker blocklist** (not malware-specific), use `BLOCKLIST`.
    - If it's an **IP geolocation database** (country/ASN mapping, not malicious IPs), use `GEOIP`.
    - If it's an **RSS/Atom threat intelligence feed** from a vendor or CERT, use `RSS`.
@@ -710,4 +722,4 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
 
 5. **Open a Pull Request** with a short description of the feed and why it belongs here.
 
-Valid categories: `IP` `DNS` `URL` `MD5` `SHA1` `SHA256` `SSL` `JA3` `CVEID` `RANSOMWARELEAK` `MISP` `IOC` `BLOCKLIST` `REPO` `RESTRICTED` `GEOIP` `RSS` `FRAMEWORK` `OSINT` `SANDBOX`.
+Valid categories: `IP` `DNS` `URL` `MD5` `SHA1` `SHA256` `HASH` `SSL` `JA3` `CVEID` `RANSOMWARELEAK` `MISP` `IOC` `BLOCKLIST` `REPO` `RESTRICTED` `GEOIP` `RSS` `FRAMEWORK` `OSINT` `SANDBOX`.
