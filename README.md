@@ -43,11 +43,11 @@ Sources aggregated from:
 | `REPO` | GitHub repositories with IOC collections — no direct machine-readable feed URL | 63 |
 | `RESTRICTED` | Feeds requiring registration or an API key (free or commercial) to access | 6 |
 | `GEOIP` | IP geolocation databases — country/ASN/region mapping (not threat intel) | 3 |
-| `RSS` | Threat intelligence RSS/Atom feeds from vendors, CERTs, and security researchers | 10 |
+| `RSS` | Threat intelligence RSS/Atom feeds from vendors, CERTs, and security researchers | 11 |
 | `FRAMEWORK` | Threat intelligence frameworks, matrices, and tracking tools (MITRE, APT maps, etc.) | 4 |
 | `OSINT` | Open-source intelligence platforms and search engines for IOC investigation | 6 |
 | `SANDBOX` | Online malware analysis sandboxes for dynamic file and URL analysis | 3 |
-| **Total** | | **430** |
+| **Total** | | **431** |
 <!-- STATS_TABLE_END -->
 
 ---
@@ -631,7 +631,7 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
 | IP2Location | IP2Location LITE DB1 – IP to Country database (free, no key required) | <abbr title="Active">🟢</abbr> | [↗](https://download.ip2location.com/lite/IP2LOCATION-LITE-DB1.CSV.ZIP) |
 | IPDeny.com | IPDeny country IP blocks – all zones (tar.gz, updated daily) | <abbr title="Active">🟢</abbr> | [↗](http://www.ipdeny.com/ipblocks/data/countries/all-zones.tar.gz) |
 
-### RSS (10)
+### RSS (11)
 
 | Vendor | Description | Status | URL |
 | --- | --- | :---: | --- |
@@ -639,6 +639,7 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
 | Checkpoint | Checkpoint Research Feed | <abbr title="Active">🟢</abbr> | [↗](https://research.checkpoint.com/feed) |
 | CISA | CISA Cybersecurity Advisories | <abbr title="Active">🟢</abbr> | [↗](https://www.cisa.gov/cybersecurity-advisories/all.xml) |
 | Cisco | Talos Intelligence Feed | <abbr title="Active">🟢</abbr> | [↗](https://feeds.feedburner.com/feedburner/Talos) |
+| FlawDB | Aggregated CVE and security advisory feed enriched with CISA KEV and EPSS | <abbr title="Not checked">⚪</abbr> | [↗](https://flawdb.com/feed.xml) |
 | Google | Google Threat Intelligence Feed | <abbr title="Active">🟢</abbr> | [↗](https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v) |
 | ICHI | Internet Cyber Health Index – daily threat alert digest aggregating signals from CISA KEV, abuse.ch, Shodan, and Censys | <abbr title="Active">🟢</abbr> | [↗](https://ichi.global/api/alerts) |
 | Kaspersky | Securelist APT Attacks Feed | <abbr title="Active">🟢</abbr> | [↗](https://securelist.com/threat-category/apt-targeted-attacks/feed/) |
