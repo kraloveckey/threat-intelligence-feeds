@@ -313,7 +313,7 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
 | StopForumSpam | Forum spammer IPs – last 180 days ALL (ZIP) | <abbr title="Active">🟢</abbr> | [↗](https://www.stopforumspam.com/downloads/listed_ip_180_all.zip) |
 | ThreatCluster | Suricata rules for current network indicators | <abbr title="Active">🟢</abbr> | [↗](https://threatcluster.io/api/iocs/public/suricata.rules) |
 | threatview.io | OSINT IOCs from Twitter and Pastebin | <abbr title="Active">🟢</abbr> | [↗](https://threatview.io/Downloads/Experimental-IOC-Tweets.txt) |
-| threatview.io | High Confidence Cobalt Strike C2 Feed | <abbr title="Offline">🔴</abbr> | [↗](https://threatview.io/Downloads/High-Confidence-CobaltStrike-C2%20-Feeds.txt) |
+| threatview.io | High Confidence Cobalt Strike C2 Feed | <abbr title="Active">🟢</abbr> | [↗](https://threatview.io/Downloads/High-Confidence-CobaltStrike-C2%20-Feeds.txt) |
 | threatview.io | IP High Confidence Feed | <abbr title="Active">🟢</abbr> | [↗](https://threatview.io/Downloads/IP-High-Confidence-Feed.txt) |
 | TorProject | Tor Exit Addresses (TorProject official) | <abbr title="Active">🟢</abbr> | [↗](https://check.torproject.org/exit-addresses) |
 | Turris | Turris Greylist – IPs observed attacking Turris routers | <abbr title="Active">🟢</abbr> | [↗](https://www.turris.cz/greylist-data/greylist-latest.csv) |
@@ -485,9 +485,9 @@ Status legend: 🟢 Active – 🔴 Offline – 🔒 Restricted (requires API ke
 | mthcht | Suspicious User-agent | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_http_user_agents_list.csv) |
 | mthcht | Suspicious USB Ids | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_usb_ids_list.csv) |
 | mthcht | Suspicious mutex names | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_mutex_names_list.csv) |
-| mthcht | Suspicious MAC address | <abbr title="Offline">🔴</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_mac_address_list.csv) |
+| mthcht | Suspicious MAC address | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_mac_address_list.csv) |
 | mthcht | Suspicious Hostname | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_hostnames_list.csv) |
-| mthcht | Microsoft App IDs List (BEC Detection) | <abbr title="Offline">🔴</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/microsoft_apps_list.csv) |
+| mthcht | Microsoft App IDs List (BEC Detection) | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/microsoft_apps_list.csv) |
 | mthcht | Metadata Executables | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/Windows%20Metadata/executables_metadata_informations_list.csv) |
 | mthcht | DNS over HTTPS server list | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/dns_over_https_servers_list.csv) |
 | mthcht | Dynamic DNS domains list | <abbr title="Active">🟢</abbr> | [↗](https://github.com/mthcht/awesome-lists/blob/main/Lists/DYNDNS/dyndns_list.csv) |
