@@ -435,3 +435,4 @@ ThreatCluster;Malicious domains as hosts file for Pi-hole and AdGuard Home (TXT)
 ThreatCluster;Network indicators - domains, IPs and URLs with first/last seen (CSV);IOC;https://threatcluster.io/api/iocs/public/feed.csv;Active
 ThreatCluster;Malware file hashes from validated incident reporting (TXT);HASH;https://threatcluster.io/api/iocs/public/hashes.txt;Active
 ThreatCluster;Suricata rules for current network indicators;IP;https://threatcluster.io/api/iocs/public/suricata.rules;Active
+WhatCyber;New CISA KEV entries with due date, ransomware use, CVSS and EPSS (50 newest, JSON);CVEID;https://www.whatcyber.com/feeds/kev.json;
