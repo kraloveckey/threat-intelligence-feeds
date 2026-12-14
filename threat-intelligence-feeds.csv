@@ -327,7 +327,7 @@ blackorbird;APT Report IOC repository;REPO;https://github.com/blackorbird/APT_RE
 unknownhad;CloudIntel – cloud-specific IOC repository;REPO;https://github.com/unknownhad/CloudIntel;Active
 SpamHaus;Extended DROP list – ASNs (eDROP);IP;https://www.spamhaus.org/drop/edrop.txt;Active
 jeroengui;Phishing URLs – last week community feed;URL;https://file.jeroengui.be/phishing/last_week.txt;Active
-rosti.bin;Public threat intelligence reports feed;IOC;https://rosti.bin.re/feeds;Offline
+rosti.bin;Public threat intelligence reports feed;IOC;https://rosti.bin.re/feeds;Active
 Bert-JanP;Open Source Threat Intel Feeds;REPO;https://github.com/Bert-JanP/Open-Source-Threat-Intel-Feeds;Active
 mthcht;Unit42 IOC by mthcht;REPO;https://github.com/mthcht/iocs;Active
 ThreatLabz;Zscaler ThreatLabz Ransomware notes;REPO;https://github.com/ThreatLabz/ransomware_notes;Active
@@ -337,7 +337,7 @@ mthcht;Threat Hunting yara rules;REPO;https://github.com/mthcht/ThreatHunting-Ke
 mthcht;Offensive Tools detection patterns;IOC;https://raw.githubusercontent.com/mthcht/ThreatHunting-Keywords/main/offensive_tool_keyword.csv;Active
 mthcht;Greyware Tools detection patterns;IOC;https://raw.githubusercontent.com/mthcht/ThreatHunting-Keywords/main/greyware_tool_keyword.csv;Active
 mthcht;AV signatures keywords;IOC;https://github.com/mthcht/ThreatHunting-Keywords/blob/main/signature_keyword.csv;Active
-mthcht;Suspicious Named pipes;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_named_pipe_list.csv;Active
+mthcht;Suspicious Named pipes;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_named_pipe_list.csv;Offline
 mthcht;Suspicious Windows Services;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_windows_services_names_list.csv;Active
 mthcht;Suspicious Windows Tasks;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_windows_tasks_list.csv;Active
 mthcht;Suspicious destination port;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_ports_list.csv;Active
@@ -361,7 +361,7 @@ mthcht;Ransomware known file name ransom notes;IOC;https://github.com/mthcht/awe
 mthcht;Windows ASR rules;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/windows_asr_rules.csv;Active
 mthcht;VPN NordVPN IPs;IP;https://github.com/mthcht/awesome-lists/blob/main/Lists/VPN/NordVPN/nordvpn_ips_list.csv;Active
 mthcht;VPN SurfShark IPs;IP;https://github.com/mthcht/awesome-lists/blob/main/Lists/VPN/SurfSharkVPN/surfshark_vpn_servers_domains_and_ips_list.csv;Active
-mthcht;VPN MullVad IPs;IP;https://github.com/mthcht/awesome-lists/blob/main/Lists/VPN/MullVad/mullvad_relay_servers_ips_list.csv;Offline
+mthcht;VPN MullVad IPs;IP;https://github.com/mthcht/awesome-lists/blob/main/Lists/VPN/MullVad/mullvad_relay_servers_ips_list.csv;Active
 mthcht;GeoIP services Lists;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/GeoIP/ip_location_sites_list.csv;Active
 mthcht;VPN ProtonVPN IPs;IP;https://github.com/mthcht/awesome-lists/blob/main/Lists/VPN/ProtonVPN/protonvpn_ip_list.csv;Active
 NetAPI;IPv4 addresses that attacked the sensors of NetAPI Nightwatch, NetAPI's own honeypot network, in the last 48 hours - plain text, one address per line, updated every hour;IP;https://netapi.com/zf-api/f/compromised/ip/live/;Active
@@ -435,4 +435,4 @@ ThreatCluster;Malicious domains as hosts file for Pi-hole and AdGuard Home (TXT)
 ThreatCluster;Network indicators - domains, IPs and URLs with first/last seen (CSV);IOC;https://threatcluster.io/api/iocs/public/feed.csv;Active
 ThreatCluster;Malware file hashes from validated incident reporting (TXT);HASH;https://threatcluster.io/api/iocs/public/hashes.txt;Active
 ThreatCluster;Suricata rules for current network indicators;IP;https://threatcluster.io/api/iocs/public/suricata.rules;Active
-WhatCyber;New CISA KEV entries with due date, ransomware use, CVSS and EPSS (50 newest, JSON);CVEID;https://www.whatcyber.com/feeds/kev.json;
+WhatCyber;New CISA KEV entries with due date, ransomware use, CVSS and EPSS (50 newest, JSON);CVEID;https://www.whatcyber.com/feeds/kev.json;Active

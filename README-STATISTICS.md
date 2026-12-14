@@ -9,7 +9,7 @@
 | `HASH` | File hashes with mixed or unspecified algorithms | 4 |
 | `SSL` | Malicious SSL certificate fingerprints | 1 |
 | `JA3` | JA3 TLS client fingerprints | 1 |
-| `CVEID` | Known exploited CVE identifiers | 4 |
+| `CVEID` | Known exploited CVE identifiers | 5 |
 | `RANSOMWARELEAK` | Ransomware leak site victim data aggregated from multiple gang leak sites | 1 |
 | `MISP` | Structured MISP-format feeds (importable directly into MISP platform) | 6 |
 | `IOC` | Mixed-type IOC feeds containing multiple indicator types (IP, domain, URL, hash, etc.) | 32 |
@@ -21,4 +21,4 @@
 | `FRAMEWORK` | Threat intelligence frameworks, matrices, and tracking tools (MITRE, APT maps, etc.) | 4 |
 | `OSINT` | Open-source intelligence platforms and search engines for IOC investigation | 6 |
 | `SANDBOX` | Online malware analysis sandboxes for dynamic file and URL analysis | 3 |
-| **Total** | | **436** |
+| **Total** | | **437** |
