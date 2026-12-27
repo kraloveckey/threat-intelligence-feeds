@@ -30,23 +30,23 @@ Blocklist.de;IPs with Brute-Force attacks on Joomla/Wordpress/Web-Logins;IP;http
 Blocklist.de;IPs older than 2 months with more than 5000 attacks;IP;https://lists.blocklist.de/lists/strongips.txt;Active
 Blocklist.de;IPs that attacked FTP in the last 48 hours;IP;https://lists.blocklist.de/lists/ftp.txt;Active
 Blocklist.de;IPs that attacked SIP in the last 48 hours;IP;https://lists.blocklist.de/lists/sip.txt;Active
-IPsum;Malicious and/or suspicious IP addresses – Level 1;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/levels/1.txt;Active
-IPsum;Malicious and/or suspicious IP addresses – Level 2;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/levels/2.txt;Active
+IPsum;Malicious and/or suspicious IP addresses – Level 1;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/levels/1.txt;Offline
+IPsum;Malicious and/or suspicious IP addresses – Level 2;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/levels/2.txt;Offline
 IPsum;Malicious and/or suspicious IP addresses – Level 3;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/levels/3.txt;Active
 IPsum;Malicious and/or suspicious IP addresses – Level 4;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/levels/4.txt;Active
-IPsum;Malicious and/or suspicious IP addresses – Level 5;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/levels/5.txt;Active
+IPsum;Malicious and/or suspicious IP addresses – Level 5;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/levels/5.txt;Offline
 IPsum;Malicious and/or suspicious IP addresses – Level 6;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/levels/6.txt;Active
-IPsum;Malicious and/or suspicious IP addresses – Level 7;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/levels/7.txt;Active
+IPsum;Malicious and/or suspicious IP addresses – Level 7;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/levels/7.txt;Offline
 IPsum;Malicious and/or suspicious IP addresses – Level 8;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/levels/8.txt;Active
 C2IntelFeeds;C2 IP addresses – 30 day verified;IP;https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/IPC2s-30day.csv;Active
-C2IntelFeeds;C2 domain list – 30 day filter abused;DNS;https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/domainC2s-30day-filter-abused.csv;Active
+C2IntelFeeds;C2 domain list – 30 day filter abused;DNS;https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/domainC2s-30day-filter-abused.csv;Offline
 C2IntelFeeds;C2 domains with URLs – 30 day filter abused;DNS;https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/domainC2swithURL-30day-filter-abused.csv;Active
 C2IntelFeeds;C2 domains with URLs – filter abused;DNS;https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/domainC2swithURL-filter-abused.csv;Active
 C2IntelFeeds;C2 domains with URL and IP – 30 day filter abused;DNS;https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/domainC2swithURLwithIP-30day-filter-abused.csv;Active
 C2IntelFeeds;C2 domains list;DNS;https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/domainC2s.csv;Active
-C2IntelFeeds;Unverified C2 IPs;IP;https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPC2s.csv;Active
+C2IntelFeeds;Unverified C2 IPs;IP;https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPC2s.csv;Offline
 tweetfeed.live;IOCs shared by infosec community on Twitter – Today (IP/URL/DNS/Hash);IOC;https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv;Active
-tweetfeed.live;IOCs shared by infosec community on Twitter – Week (IP/URL/DNS/Hash);IOC;https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv;Active
+tweetfeed.live;IOCs shared by infosec community on Twitter – Week (IP/URL/DNS/Hash);IOC;https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv;Offline
 tweetfeed.live;IOCs shared by infosec community on Twitter – Month (IP/URL/DNS/Hash);IOC;https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/month.csv;Active
 tweetfeed.live;IOCs shared by infosec community on Twitter – Year (IP/URL/DNS/Hash);IOC;https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/year.csv;Active
 Botvrij.eu;Blacklist Domain;DNS;https://www.botvrij.eu/data/blocklist/blocklist_domain.csv;Active
@@ -65,7 +65,7 @@ OpenPhish;Phishing URLs;URL;https://openphish.com/feed.txt;Active
 Cert.PL;Malicious Domains;DNS;https://hole.cert.pl/domains/domains.csv;Active
 NIST;National Vulnerability Database CVEs;CVEID;https://services.nvd.nist.gov/rest/json/cves/2.0;Active
 Github;Fox-IT Cobalt Strike Servers;IP;https://raw.githubusercontent.com/fox-it/cobaltstrike-extraneous-space/master/cobaltstrike-servers.csv;Active
-Github;APT Notes CSV;URL;https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv;Active
+Github;APT Notes CSV;URL;https://raw.githubusercontent.com/aptnotes/data/master/APTnotes.csv;Offline
 Firehol;Firehol Level 1 Blocklist (netset);IP;https://raw.githubusercontent.com/ktsaou/blocklist-ipsets/master/firehol_level1.netset;Active
 ThreatMon;ThreatMon Daily C2 Feeds;REPO;https://github.com/ThreatMon/ThreatMon-Daily-C2-Feeds;Active
 Ellio;Firewall Threat List (Community);IP;https://cdn.ellio.tech/community-feed;Active
@@ -82,7 +82,7 @@ urlabuse;Phishing URL Feed;URL;https://urlabuse.com/public/data/phishing_url.txt
 urlabuse;Hacked URL Feed;URL;https://urlabuse.com/public/data/hacked_url.txt;Offline
 StopForumSpam;Forum Spammer IPs – 1 day (zip);IP;http://www.stopforumspam.com/downloads/listed_ip_1.zip;Active
 StopForumSpam;Forum Spammer IPs – 7 days (zip);IP;http://www.stopforumspam.com/downloads/listed_ip_7.zip;Active
-tsirolnik;Spam Domains List;DNS;https://raw.githubusercontent.com/tsirolnik/spam-domains-list/master/spamdomains.txt;Active
+tsirolnik;Spam Domains List;DNS;https://raw.githubusercontent.com/tsirolnik/spam-domains-list/master/spamdomains.txt;Offline
 ransomware.live;All ransomware victims on leak sites;RANSOMWARELEAK;https://api.ransomware.live/allcyberattacks;Active
 X4BNet;VPN IPs;IP;https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt;Active
 Daniel Austin MBCS;TOR Exit Nodes;IP;https://www.dan.me.uk/torlist/?exit;Active
@@ -96,7 +96,7 @@ DataPlane;SSH Password Auth Source IPs;IP;https://dataplane.org/sshpwauth.txt;Ac
 DataPlane;SSH Client Source IPs;IP;https://dataplane.org/sshclient.txt;Active
 DataPlane;SIP Registration Source IPs;IP;https://dataplane.org/sipregistration.txt;Active
 DataPlane;VNC RFB Source IPs;IP;https://dataplane.org/vncrfb.txt;Active
-CriticalPathSecurity;Abuse.ch IP Blocklist Feed;IP;https://raw.githubusercontent.com/CriticalPathSecurity/Public-Intelligence-Feeds/master/abuse-ch-ipblocklist.txt;Active
+CriticalPathSecurity;Abuse.ch IP Blocklist Feed;IP;https://raw.githubusercontent.com/CriticalPathSecurity/Public-Intelligence-Feeds/master/abuse-ch-ipblocklist.txt;Offline
 CriticalPathSecurity;Log4j Scanners and Exploiters;IP;https://raw.githubusercontent.com/CriticalPathSecurity/Public-Intelligence-Feeds/master/log4j.txt;Active
 MISP Project;MISP Default Feeds (metadata);URL;https://raw.githubusercontent.com/MISP/MISP/2.4/app/files/feed-metadata/defaults.json;Active
 MISP CIRCL;MISP CIRCL OSINT Feed – Hashes;MISP;https://www.circl.lu/doc/misp/feed-osint/;Active
@@ -124,13 +124,13 @@ Blocklist.net.ua;Ukrainian Blocklist (Ukraine CERT);IP;https://blocklist.net.ua/
 CleanTalk;CleanTalk Blacklist – Submitted Today;IP;https://cleantalk.org/blacklists/submited_today;Active
 CleanTalk;CleanTalk Blacklist – Updated Today;IP;https://cleantalk.org/blacklists/updated_today;Active
 CleanTalk;CleanTalk Blacklist – Top 20;IP;https://cleantalk.org/blacklists/top20;Active
-AbuseIPDB;AbuseIPDB Score 100 – Last 1 day;IP;https://raw.githubusercontent.com/borestad/blocklist-abuseipdb/main/abuseipdb-s100-1d.ipv4;Active
+AbuseIPDB;AbuseIPDB Score 100 – Last 1 day;IP;https://raw.githubusercontent.com/borestad/blocklist-abuseipdb/main/abuseipdb-s100-1d.ipv4;Offline
 AbuseIPDB;AbuseIPDB Score 100 – Last 30 days;IP;https://raw.githubusercontent.com/borestad/blocklist-abuseipdb/main/abuseipdb-s100-30d.ipv4;Active
 Maltrail;Maltrail Mass Scanner IPs;IP;https://raw.githubusercontent.com/stamparm/maltrail/master/trails/static/mass_scanner.txt;Offline
 VXVault;VXVault Malware URL List;URL;http://vxvault.net/ViriList.php?s=0&m=100;Active
 VXVault;VXVault URL List;URL;http://vxvault.net/URL_List.php;Active
 GriffinGuard;GriffinGuard Abuse 7-day Top 10K;IP;https://griffinguard.io/feeds/abuse7d_top10k.txt;Offline
-Ultimate-Hosts-Blacklist;Ultimate Hosts Blacklist IPs;IP;https://raw.githubusercontent.com/Ultimate-Hosts-Blacklist/Ultimate.Hosts.Blacklist/master/ips/ips0.list;Active
+Ultimate-Hosts-Blacklist;Ultimate Hosts Blacklist IPs;IP;https://raw.githubusercontent.com/Ultimate-Hosts-Blacklist/Ultimate.Hosts.Blacklist/master/ips/ips0.list;Offline
 Ngosang;BitTorrent Trackers IP List;BLOCKLIST;https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all_ip.txt;Active
 opsxcq;Open Proxy List;IP;https://raw.githubusercontent.com/opsxcq/proxy-list/master/list.txt;Active
 BruteForceBlocker;SSH BruteForce Blocker IPs;IP;http://danger.rulez.sk/projects/bruteforceblocker/blist.php;Active
@@ -138,7 +138,7 @@ Yoyo;Yoyo Ad Server IPs;IP;http://pgl.yoyo.org/adservers/iplist.php?ipformat=pla
 cybercrime-tracker.net;Cybercrime Tracker – All C2s;URL;https://cybercrime-tracker.net/all.php;Active
 cybercrime-tracker.net;Cybercrime Tracker – Gatelist;URL;https://cybercrime-tracker.net/ccamgate.php;Active
 cybercrime-tracker.net;Cybercrime Tracker – Hash List;MD5;https://cybercrime-tracker.net/ccamlist.php;Active
-pan-unit42;DiamondFox Panels;IP;https://raw.githubusercontent.com/pan-unit42/iocs/master/diamondfox/diamondfox_panels.txt;Active
+pan-unit42;DiamondFox Panels;IP;https://raw.githubusercontent.com/pan-unit42/iocs/master/diamondfox/diamondfox_panels.txt;Offline
 ipspamlist;IP Spam List;IP;http://www.ipspamlist.com/public_feeds.csv;Active
 CERT-PL;List of malicious domains in Poland (txt);DNS;https://hole.cert.pl/domains/domains.txt;Active
 malshare.com;Malshare Current All;MD5;https://malshare.com/daily/malshare.current.all.txt;Active
@@ -258,13 +258,13 @@ DB-IP;DB-IP Country Lite – free IP to Country database (monthly updated, fixed
 Turris;Turris Greylist – IPs observed attacking Turris routers;IP;https://www.turris.cz/greylist-data/greylist-latest.csv;Active
 James Brine;Daily malicious IPs from honeypots (SSH/FTP/RDP/GIT/SNMP/REDIS);IP;https://jamesbrine.com.au/csv;Active
 SANS ICS / DShield;DShield suggested IP blocklist;IP;https://isc.sans.edu/block.txt;Active
-IPsum;IPsum combined threat feed – all blacklists merged with occurrence count;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt;Active
+IPsum;IPsum combined threat feed – all blacklists merged with occurrence count;IP;https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt;Offline
 WSTNPHX;Email addresses used by malware;IOC;https://raw.githubusercontent.com/WSTNPHX/scripts-n-tools/master/malware-email-addresses.txt;Active
 SecurityScorecard;Public IoCs from SecurityScorecard technical blog posts;REPO;https://github.com/securityscorecard/SSC-Threat-Intel-IoCs;Active
 phishdestroy;PhishDestroy blocklist – phishing and malicious domains;DNS;https://raw.githubusercontent.com/phishdestroy/destroylist/refs/heads/main/list.txt;Active
 SANS ICS;SANS ICS Intel Feed – community threat indicators;IP;https://isc.sans.edu/api/intelfeed;Active
 CriticalPathSecurity;CPS collected IOCs (Zeek intel format);IP;https://raw.githubusercontent.com/CriticalPathSecurity/Zeek-Intelligence-Feeds/master/cps-collected-iocs.intel;Active
-CriticalPathSecurity;CPS LockBit ransomware IPs;IP;https://raw.githubusercontent.com/CriticalPathSecurity/Zeek-Intelligence-Feeds/master/lockbit_ip.intel;Active
+CriticalPathSecurity;CPS LockBit ransomware IPs;IP;https://raw.githubusercontent.com/CriticalPathSecurity/Zeek-Intelligence-Feeds/master/lockbit_ip.intel;Offline
 CriticalPathSecurity;CPS stalkerware indicators;IP;https://raw.githubusercontent.com/CriticalPathSecurity/Zeek-Intelligence-Feeds/master/stalkerware.intel;Active
 CriticalPathSecurity;CPS file transfer portal IOCs;URL;https://raw.githubusercontent.com/CriticalPathSecurity/Zeek-Intelligence-Feeds/master/filetransferportals.intel;Active
 CriticalPathSecurity;CPS Ragnar Locker ransomware IOCs;IP;https://raw.githubusercontent.com/CriticalPathSecurity/Zeek-Intelligence-Feeds/master/ragnar.intel;Active
@@ -291,12 +291,12 @@ NETSHIELD;HoneyDB community honeypot IPs (API);IP;https://raw.githubusercontent.
 NETSHIELD;Bot and scanner IPs (daily);IP;https://raw.githubusercontent.com/juergen2025sys/NETSHIELD/main/bot_detector_blacklist_ipv4.txt;Active
 NETSHIELD;AbuseIPDB top reported IPs Score ≥50 (API);IP;https://raw.githubusercontent.com/juergen2025sys/NETSHIELD/main/abuseipdb_api_blacklist.txt;Offline
 NETSHIELD;High-risk ASN blocklist Score ≥50;IP;https://raw.githubusercontent.com/juergen2025sys/NETSHIELD/main/asn_blocklist_firewall.txt;Offline
-SentinelPhishFeed;Phishing URLs feed (auto-updated multiple times daily);URL;https://raw.githubusercontent.com/rjn32s/SentinelPhishFeed/main/urls.txt;Active
+SentinelPhishFeed;Phishing URLs feed (auto-updated multiple times daily);URL;https://raw.githubusercontent.com/rjn32s/SentinelPhishFeed/main/urls.txt;Offline
 SentinelPhishFeed;Malicious IP address feed;IP;https://raw.githubusercontent.com/rjn32s/SentinelPhishFeed/main/ips.txt;Active
-SentinelPhishFeed;Phishing and malware domains feed;DNS;https://raw.githubusercontent.com/rjn32s/SentinelPhishFeed/main/domains.txt;Active
+SentinelPhishFeed;Phishing and malware domains feed;DNS;https://raw.githubusercontent.com/rjn32s/SentinelPhishFeed/main/domains.txt;Offline
 SentinelPhishFeed;File hash IOCs (MD5/SHA);HASH;https://raw.githubusercontent.com/rjn32s/SentinelPhishFeed/main/hashes.txt;Active
 ExtSentry;Malicious browser extension IDs (all);URL;https://raw.githubusercontent.com/ExtSentry/ExtSentry.github.io/main/feeds/ioc_all_extension_ids.txt;Active
-ExtSentry;Malicious browser extension IDs only;URL;https://raw.githubusercontent.com/ExtSentry/ExtSentry.github.io/main/feeds/ioc_malicious_extension_ids.txt;Active
+ExtSentry;Malicious browser extension IDs only;URL;https://raw.githubusercontent.com/ExtSentry/ExtSentry.github.io/main/feeds/ioc_malicious_extension_ids.txt;Offline
 ExtSentry;Suspicious browser extension IDs only;URL;https://raw.githubusercontent.com/ExtSentry/ExtSentry.github.io/main/feeds/ioc_suspicious_extension_ids.txt;Active
 ExtSentry;Browser extension CRX SHA-256 file hashes;SHA256;https://raw.githubusercontent.com/ExtSentry/ExtSentry.github.io/main/feeds/ioc_crx_sha256_hashes.txt;Active
 ExtSentry;Browser extensions enriched IOC feed (CSV);URL;https://raw.githubusercontent.com/ExtSentry/ExtSentry.github.io/main/feeds/extsentry_ioc_feed.csv;Active
@@ -305,7 +305,7 @@ mthcht;SOC/DFIR detection lists – VPN IPs, Named Pipes, Suspicious Services, E
 hagezi;DNS Pro Blocklist – comprehensive DNS blocklist (ads, tracking, malware, phishing);DNS;https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/pro.txt;Offline
 hagezi;DNS Pro++ Blocklist – more aggressive version of Pro list;DNS;https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/pro.plus.txt;Offline
 blocklistproject;Block Lists – comprehensive domain blocklists (ads, malware, phishing, ransomware, scam);REPO;https://github.com/blocklistproject/Lists;Active
-jarelllama;Scam Blocklist – phishing and scam domains (wildcard format);DNS;https://raw.githubusercontent.com/jarelllama/Scam-Blocklist/main/lists/wildcard_domains/scams.txt;Active
+jarelllama;Scam Blocklist – phishing and scam domains (wildcard format);DNS;https://raw.githubusercontent.com/jarelllama/Scam-Blocklist/main/lists/wildcard_domains/scams.txt;Offline
 NetAPI;Compromised domains seen in the last 24 hours (malware, phishing, C2 hosts) - plain text, one domain per line, rebuilt daily;DNS;https://netapi.com/zf-api/f/compromised/domains/live/;Active
 NetAPI;Compromised domains, full historical list - plain text, one domain per line;DNS;https://netapi.com/zf-api/f/compromised/domains/full/;Active
 Volexity;Volexity Threat Intelligence IOC repository;REPO;https://github.com/volexity/threat-intel;Active
@@ -334,13 +334,13 @@ ThreatLabz;Zscaler ThreatLabz Ransomware notes;REPO;https://github.com/ThreatLab
 UrlHaus;UrlHaus_misp ASN feeds;URL;https://urlhaus.abuse.ch/feeds/;Active
 vx-underground;Samples and Intelligence Reports;REPO;https://vx-underground.org/Samples;Active
 mthcht;Threat Hunting yara rules;REPO;https://github.com/mthcht/ThreatHunting-Keywords-yara-rules;Active
-mthcht;Offensive Tools detection patterns;IOC;https://raw.githubusercontent.com/mthcht/ThreatHunting-Keywords/main/offensive_tool_keyword.csv;Active
+mthcht;Offensive Tools detection patterns;IOC;https://raw.githubusercontent.com/mthcht/ThreatHunting-Keywords/main/offensive_tool_keyword.csv;Offline
 mthcht;Greyware Tools detection patterns;IOC;https://raw.githubusercontent.com/mthcht/ThreatHunting-Keywords/main/greyware_tool_keyword.csv;Active
 mthcht;AV signatures keywords;IOC;https://github.com/mthcht/ThreatHunting-Keywords/blob/main/signature_keyword.csv;Active
 mthcht;Suspicious Named pipes;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_named_pipe_list.csv;Active
-mthcht;Suspicious Windows Services;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_windows_services_names_list.csv;Offline
-mthcht;Suspicious Windows Tasks;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_windows_tasks_list.csv;Active
-mthcht;Suspicious destination port;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_ports_list.csv;Active
+mthcht;Suspicious Windows Services;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_windows_services_names_list.csv;Active
+mthcht;Suspicious Windows Tasks;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_windows_tasks_list.csv;Offline
+mthcht;Suspicious destination port;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_ports_list.csv;Offline
 mthcht;Suspicious Firewall rules;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_windows_firewall_rules_list.csv;Active
 mthcht;Suspicious User-agent;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_http_user_agents_list.csv;Active
 mthcht;Suspicious USB Ids;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_usb_ids_list.csv;Active
@@ -349,7 +349,7 @@ mthcht;Suspicious MAC address;IOC;https://github.com/mthcht/awesome-lists/blob/m
 mthcht;Suspicious Hostname;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/suspicious_hostnames_list.csv;Active
 mthcht;Microsoft App IDs List (BEC Detection);IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/microsoft_apps_list.csv;Active
 mthcht;Metadata Executables;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/Windows%20Metadata/executables_metadata_informations_list.csv;Active
-mthcht;DNS over HTTPS server list;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/dns_over_https_servers_list.csv;Offline
+mthcht;DNS over HTTPS server list;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/dns_over_https_servers_list.csv;Active
 mthcht;Dynamic DNS domains list;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/DYNDNS/dyndns_list.csv;Active
 mthcht;Sinkholed Domains;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/Domains/sinkholed_servers/sinkholed_domains.csv;Active
 mthcht;Hijacklibs;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/Hijacklibs/hijacklibs_list.csv;Active
@@ -358,7 +358,7 @@ mthcht;Malicious Bootloader List;HASH;https://github.com/mthcht/awesome-lists/bl
 mthcht;Malicious SSL Certificates List;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/SSL%20CERTS/ssl_certificates_malicious_list.csv;Active
 mthcht;Ransomware known file extensions;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/ransomware_extensions_list.csv;Active
 mthcht;Ransomware known file name ransom notes;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/ransomware_notes_list.csv;Active
-mthcht;Windows ASR rules;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/windows_asr_rules.csv;Offline
+mthcht;Windows ASR rules;IOC;https://github.com/mthcht/awesome-lists/blob/main/Lists/windows_asr_rules.csv;Active
 mthcht;VPN NordVPN IPs;IP;https://github.com/mthcht/awesome-lists/blob/main/Lists/VPN/NordVPN/nordvpn_ips_list.csv;Active
 mthcht;VPN SurfShark IPs;IP;https://github.com/mthcht/awesome-lists/blob/main/Lists/VPN/SurfSharkVPN/surfshark_vpn_servers_domains_and_ips_list.csv;Active
 mthcht;VPN MullVad IPs;IP;https://github.com/mthcht/awesome-lists/blob/main/Lists/VPN/MullVad/mullvad_relay_servers_ips_list.csv;Active
